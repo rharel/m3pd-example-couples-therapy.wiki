@@ -22,3 +22,6 @@ The following lists related repositories:
 - [m3pd-expectations](https://github.com/rharel/m3pd-expectations): Expectation-based action selection and timing.
 - [m3pd-example-couples-therapy](https://github.com/rharel/m3pd-example-couples-therapy): The prototype scenario application.
 - [m3pd-common](https://github.com/rharel/m3pd-common): Common utilities shared across the entire project.
+
+## Further resources
+ - [Class reference](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/annotated.html)
