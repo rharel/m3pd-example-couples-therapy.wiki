@@ -5,8 +5,8 @@ Our ability to model, render, and animate realistic-looking virtual characters i
 Development of new conversation-modeling concepts and their implementation is motivated by a case-study prototype for a couples-therapy scenario. The goal is to continually explore, implement, and test new ideas to make the prototype more realistic without losing generality or compromising usability.
 
 ## Project components
-So far the entire project consists of the following:
- - __A communication management system__: It coordinating a multi-modal perception/action cycle between agents.
+So far the project consists of the following:
+ - __A communication management system__: It coordinates a multi-modal perception/action cycle between agents.
  - __A baseline framework for authoring conversational agency systems__: It decomposes an agent’s perception/action iteration into several modules, and is designed specifically with multi-party, interruption-enabled interaction in
 mind.
  - __An agency system inspired by social practice theory:__ It uses the concept of ‘expectations’ as a guide for both action selection and timing.
