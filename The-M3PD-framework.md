@@ -1,4 +1,3 @@
-# The M<sup>3</sup>PD framework
 Our ability to model, render, and animate realistic-looking virtual characters is improving rapidly. In contrast, progress in modes of interaction with these characters remains stagnant. Existing methods tend to suffer from three major drawbacks: they (1) support a limited number of communication modalities, (2) are heavily geared towards one-on-one, single-initiative type of interactions, and (3) are often built to serve in narrowly specialized scenarios. __The Multi-Modal Multi-Party Dialogue (M<sup>3</sup>PD) framework is an attempt to reach a practical, generic model for human-human conversation.__
 
 ## Research methodology
