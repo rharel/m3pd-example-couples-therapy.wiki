@@ -1,0 +1,58 @@
+The communication management system (CMS) coordinates the perception/action cycle between agents. It collects the actions of one cycle, and makes them available for perception in the next. To accommodate for multi-modality, data flowing through the system is divided into _channels_, with each one representing one modality. Each channel carries _packets_: a packet is a pairing of a piece of data with the agent which produced it.
+
+## The perception/action cycle
+Let `D(i)` be the set of packets produced by agents in iteration `i`. The CMS coordinates perception/action for iteration `i` as follows:
+1. Let all agents process `D(i)`.
+2. Let all agents produce action-data in response and store it in `D(i+1)`.
+
+## Usage
+Usage of the CMS consists three aspects: (1) Initializing the system, (2) engaging agents, (3) executing iterations  of the perception/action cycle. Below are walkthroughs for each one.
+
+### Initializing the system
+Instantiate a new [communication manager](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_communication_1_1_management_1_1_communication_manager.html) with two channels carrying data of types `A` and `B`:
+```cs
+var system = (
+    new CommunicationManager().Builder()
+        .Support<A>()
+        .Support<B>()
+        .Build()
+);
+```
+
+### Agent (dis)engagement
+With an instance of the CMS, we can now engage/disengage [agents](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/interfacerharel_1_1_m3_p_d_1_1_communication_1_1_management_1_1_agent.html). Only engaged agents participate in the [perception/action cycle](#The-perception/action-cycle) coordination.
+```cs
+Agent alice = ...
+
+system.Engage(alice);
+system.Disengage(alice);
+```
+
+### Executing perception/action iterations
+An iteration is initiated by:
+```cs
+system.Update();
+```
+At which point each agent will have its `Perceive` method invoked, 
+```cs
+// An implementation of Agent.Perceive()
+public void Perceive(
+    CommunicationManager manager, 
+    ImmutableChannelBatch channels)
+{
+    foreach (DataPacket<A> packet in channels.GetPackets<A>()) 
+    { 
+        string sender = packet.SenderID;
+        A data = packet.Payload;
+    }
+}
+```
+followed by `Act`:
+```cs
+// An implementation of Agent.Act()
+public void Act(DataSubmission submission)
+{
+   var some_output = new A();
+   submission.Add(some_output);
+}
+```
