@@ -10,3 +10,19 @@ Dialogue moves are made up of three components:
 1. A type identifier (e.g. `Greeting`, `Question`, `Answer`).
 2. Zero or more addressees.
 3. Optional user-defined custom properties.
+
+## Usage
+The preferred way to instantiate a move is through one of the methods in the [DialogueMoves](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_dialogue___moves_1_1_dialogue_moves.html) (note the plural) static class. Below are a few examples.
+
+### Type only
+```cs
+var move = DialogueMoves.Create("greeting");
+```
+### With addressees
+```cs
+var move = DialogueMoves.Create("greeting", /* addressees: */ "alice", "bob");
+```
+### With custom properties
+```cs
+var move = DialogueMoves.Create("greeting", properties: new GreetingProperties(...));
+``` 
