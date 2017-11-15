@@ -20,7 +20,7 @@ var system = (
 ```
 
 ### Agent (dis)engagement
-With an instance of the CMS, we can now engage/disengage [agents](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/interfacerharel_1_1_m3_p_d_1_1_communication_1_1_management_1_1_agent.html). Only engaged agents participate in the [perception/action cycle](#The-perceptionaction-cycle) coordination.
+With an instance of the CMS, we can now engage/disengage [agents](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/interfacerharel_1_1_m3_p_d_1_1_communication_1_1_management_1_1_agent.html). Only engaged agents participate in the [perception/action cycle](#the-perceptionaction-cycle) coordination.
 ```cs
 Agent alice = ...
 
