@@ -7,10 +7,10 @@ Development of new conversation-modeling concepts and their implementation is mo
 ## Project components
 So far the project consists of the following:
  - A __[[communication management system]]__: It coordinates a multi-modal perception/action cycle between agents.
- - __A baseline framework for authoring conversational agency systems__: It decomposes an agent’s perception/action iteration into several modules, and is designed specifically with multi-party, interruption-enabled interaction in
+ - A generic __[[agency model]]__: It decomposes an agent’s perception/action iteration into several modules, and is designed specifically with multi-party, interruption-enabled interaction in
 mind.
- - __An agency system inspired by social practice theory:__ It uses the concept of ‘expectations’ as a guide for both action selection and timing.
- - __A prototype case-study application__: Wherein all previously mentioned components function side by side and are used to simulate a minimal couples-therapy session scenario.
+ - An __[[expectation-based agency]]__ system: It uses the concept of ‘expectations’ as a guide for both action selection and timing.
+ - A prototype __[[case-study application]]__: Wherein all previously mentioned components function side by side and are used to simulate a minimal couples-therapy session scenario.
 
 ## Implementation
 
