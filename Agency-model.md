@@ -18,7 +18,7 @@ The agency process is segmented into several modules and an [[information state]
          src="https://www.rharel.com/static/research/virtual-dialogue/img/agency_model.svg"/>
 </p>
 
-There are six modules types in total:
+There are six module types in total:
  * [[Recent activity perception]] (RAP)
  * [[Current activity perception]] (CAP)
  * [[State update]] (SU)
