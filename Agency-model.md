@@ -43,7 +43,7 @@ var modules = new ModuleBundle.Builder()
 ```
 If a module is left unspecified, it is replaced by a stub implementation.
 
-Once we have our modules are bundled, create a new system instance:
+Once we have our modules bundled, create a new system instance:
 ```cs
 var InformationState = ...
 var system = new AgencySystem(state, modules);
