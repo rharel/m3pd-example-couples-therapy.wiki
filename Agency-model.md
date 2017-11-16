@@ -1,9 +1,14 @@
-Agency in M<sup>3</sup>PD refers to the following internal process of an agent:
+__Agency__ in M<sup>3</sup>PD refers to the following internal process of an agent:
 1. Interpret perceived events.
 2. Determine and apply the effect of these events on the internal state.
 3. Select a [[dialogue move]] to perform based on the new state.
 4. Detect when it is an appropriate time to execute (or to cancel execution of) the selected move.
 5. Express the selected move through concrete behavior.
+
+| __Vitals__     |                  |
+|:---------------|------------------|
+| Component      | [[Agency model]] |
+| Reference page | [Agency.System.AgencySystem](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_system_1_1_agency_system.html) | 
 
 ## Modules and state
 The agency process is segmented into several modules and an [[information state]] object that is shared among them. The state's purpose is to host information components that are required by more than one module. Below is an overview of the entire model.
