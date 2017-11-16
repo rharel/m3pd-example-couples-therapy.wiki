@@ -1,4 +1,4 @@
-We use the term __scenario administrator__ to refer to the entity responsible for selecting and combining several [agency modules](Agency-model#modules-and-state) into one system instance and deploying in a scenario of choice. To successfully deploy, the administrator must:
+We use the term __scenario administrator__ to refer to the entity responsible for selecting and combining several [agency modules](Agency-model#modules-and-state) into one system instance and deploying it in a scenario of choice. To successfully deploy, the administrator must:
 1. Obtain an implementation of the six [agency modules](Agency-model#modules-and-state), provided by either themselves or a third-party.
 2. Review each module's required [[information state]] components and build a new state instance satisfying those.
 3. Combine the modules and state into a complete [agency system](Agency-model#initializing-the-system).
