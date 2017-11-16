@@ -26,7 +26,6 @@ sealed class MyRAP: RAPModule
 Use the supplied `report` argument to forward detected events to the agency system:
 ```cs
 // [within ComposeActivityReport()]
-Agent source = ...
 DialogueMove move = ... 
-report.Add(source, move);
+report.Add("alice", move);
 ```
