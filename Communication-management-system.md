@@ -38,7 +38,9 @@ An iteration is initiated by:
 ```cs
 system.Update();
 ```
-At which point each agent will have its `Perceive` method invoked, 
+
+### Perceiving data
+At the start of an iteration each agent will have its `Perceive` method invoked: 
 ```cs
 // An implementation of Agent.Perceive()
 public void Perceive(
@@ -52,7 +54,9 @@ public void Perceive(
     }
 }
 ```
-followed by `Act`:
+
+### Submitting data
+Perception is followed by an invocation of `Act`, where output behavior data may be submitted:
 ```cs
 // An implementation of Agent.Act()
 public void Act(DataSubmission submission)
