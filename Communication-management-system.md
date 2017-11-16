@@ -1,4 +1,4 @@
-The __communication management system (CMS)__ coordinates the perception/action cycle between agents. It collects the actions of one cycle, and makes them available for perception in the next. To accommodate for multi-modality, data flowing through the system is divided into _channels_, with each one representing one modality. Each channel carries _packets_: a packet is a pairing of a piece of data with the agent which produced it.
+The __communication management system (CMS)__ coordinates the perception/action cycle between agents. It collects the actions of one cycle, and makes them available for perception in the next. To accommodate for multi-modality, data flowing through the system is divided into _channels_, with each one representing one modality. Each channel carries _packets_: a packet is a pairing of a piece of data with the agent which produced it. The number of channels and the types of data they carry is up to the [[scenario administrator]] to decide.
 
 ## The perception/action cycle
 Let `D(i)` be the set of packets produced by agents in iteration `i`. The CMS coordinates perception/action for iteration `i` as follows:
