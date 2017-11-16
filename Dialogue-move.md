@@ -11,6 +11,9 @@ Dialogue moves are made up of three components:
 2. Zero or more addressees.
 3. Optional user-defined custom properties.
 
+## Duration
+Realization of dialogue moves in M<sup>3</sup>PD is generally __not instantaneous, but rather durative__, which opens the door to supporting [[interruption]]. The [[idle move|Dialogue-move#the-idle-move]] (below) is an exception.
+
 ## The idle move
 There is one special universal move with the reserved identifier `idle`. It is unique because it is the one move agents default to when no other move is selected. It is accessible through a property on the static [Idle](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_dialogue___moves_1_1_idle.html) class.
 ```cs
