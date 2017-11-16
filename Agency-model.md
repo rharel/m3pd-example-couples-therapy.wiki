@@ -26,4 +26,30 @@ There are six modules types in total:
  * [[Action timing]] (AT)
  * [[Action realization]] (AR)
 
-RAP and CAP are responsible for perceiving external agent behavior, and interpreting it as [[dialogue events|Dialogue event]]. SU then takes their combined output, and updates the [[information state]] based on those. AS uses the new state to select a [[dialogue move]] to perform, and AT indicates whether now is an appropriate time to be realizing it. If it is , then AR converts the abstract move into concrete output behavior. 
+RAP and CAP are responsible for perceiving external agent behavior, and interpreting it as [[dialogue events|Dialogue event]]. SU then takes their combined output, and updates the [[information state]] based on those. AS uses the new state to select a [[dialogue move]] to perform, and AT indicates whether now is an appropriate time to be realizing it. If it is , then AR converts the abstract move into concrete output behavior.
+
+## Usage
+Using the agency model is straightforward: (1) initialize it, (2) execute perception/action cycles.
+
+### Initializing the system
+Assuming we have an implementation of all modules and a valid information state, the first step would be to bundle our modules together:
+```cs
+var modules = new ModuleBundle.Builder()
+    .WithRecentActivityPerceptionBy(new MyRAP(...))
+    .WithCurrentActivityPerceptionBy(new MyCAP(...))
+    .WithStateUpdateBy(new MySU(...))
+    // ... and so on, where My* is the chosen implementation of the respective module.
+    .Build();
+```
+If a module is left unspecified, it is replaced by a stub implementation.
+
+Once we have our modules are bundled, create a new system instance:
+```cs
+var InformationState = ...
+var system = new AgencySystem(state, modules);
+```
+
+### Executing a perception/action cycle
+```cs
+system.Step();
+```
