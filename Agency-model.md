@@ -21,4 +21,4 @@ There are six modules types in total:
  * [[Action timing]] (AT)
  * [[Action realization]] (AR)
 
-RAP and CAP are responsible for perceiving external agent behavior, and interpreting it as [dialogue events](Dialogue-event). SU then takes their combined output, and updates the [[information state]] based on those. AS uses the new state to select a [[dialogue move]] to perform, and AT indicates whether now is an appropriate time to be realizing it. If it is , then AR converts the abstract move into concrete output behavior. 
+RAP and CAP are responsible for perceiving external agent behavior, and interpreting it as [[dialogue events|Dialogue event]]. SU then takes their combined output, and updates the [[information state]] based on those. AS uses the new state to select a [[dialogue move]] to perform, and AT indicates whether now is an appropriate time to be realizing it. If it is , then AR converts the abstract move into concrete output behavior. 
