@@ -7,7 +7,7 @@ The __State Update module (SU)__ is responsible for updating the [[agency system
 
 | __Module specification__ |                           |
 |:-------------------------|---------------------------|
-| Input                    | The combined output of [[RAP\|Recent activity perception]] and [[CAP\|Current activity perception]] |
+| Input                    | The combined output of [[RAP\|Recent activity perception]] and [[CAP\|Current activity perception]]. |
 | Output                   | _[None]_ |
 | [[Invocation index\|Module invocation index]] | 1     |
 
