@@ -11,6 +11,11 @@ Dialogue moves are made up of three components:
 2. Zero or more addressees.
 3. Optional user-defined custom properties.
 
+## The idle move
+There is one special universal move with the reserved identifier `idle`. It is unique because it is the one move agents default to when no over move is selected. It is accessible through a property on the static [Idle](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_dialogue___moves_1_1_idle.html) class.
+```cs
+var idle = Idle.Instance;
+```
 ## Usage
 The preferred way to instantiate a move is through one of the methods in the [DialogueMoves](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_dialogue___moves_1_1_dialogue_moves.html) (note the plural) static class. Below are a few examples.
 
