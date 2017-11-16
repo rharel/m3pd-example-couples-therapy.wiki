@@ -47,7 +47,7 @@ public void Perceive(
     CommunicationManager manager, 
     ImmutableChannelBatch channels)
 {
-    foreach (DataPacket<A> packet in channels.GetPackets<A>()) 
+    foreach (var packet in channels.GetPackets<A>()) 
     { 
         string sender = packet.SenderID;
         A data = packet.Payload;
