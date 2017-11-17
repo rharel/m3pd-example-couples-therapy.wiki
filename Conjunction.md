@@ -10,3 +10,4 @@ A __conjunction__ is a type of composite [[expectation]]. A conjunction `p` anti
 | Kind           | Composite        |
 | Perpetual      | No               |
 | Children       | `n >= 2`         | 
+| Has scope carrier | No            |  
