@@ -1,4 +1,4 @@
-__Expectations__ are a tool that lets us express what [[dialogue moves|Dialogue move]] are expected of which agents and at what time. Expectations fall under one of two [[kinds|Expectation#types]]: either _atomic_ or _composite_. Atomic expectations predict the realization of concrete dialogue moves by specific agents. In contrast, composites serve as containers for other expectations. We use the term _parent_ to refer to the composite itself and _children_ to refer to the collection of expectations it contains. Composites are used to indicate some temporal relationship among their children, and/or to impose logical constraint(s) upon them. Using atomics and composites, we are able to construct an expectation arrangement describing an interaction. To relate an arrangement to the dynamic progression of an ongoing interaction, expectations are augmented with two kinds of state-annotation: _[[relevance|Expectation#relevance]]_ and _[[resolution|Expectation#resolution]]_.
+__Expectations__ are a tool that lets us express what [[dialogue moves|Dialogue move]] are expected of which agents and at what time. Expectations fall under one of two [[kinds|Expectation#types]]: either _atomic_ or _composite_. Using atomics and composites, we are able to construct an expectation arrangement describing an interaction. To relate an arrangement to the dynamic progression of an ongoing interaction, expectations are augmented with two kinds of state-annotation: _[[relevance|Expectation#relevance]]_ and _[[resolution|Expectation#resolution]]_.
 
 | __Vitals__     |                  |
 |:---------------|------------------|
@@ -6,7 +6,7 @@ __Expectations__ are a tool that lets us express what [[dialogue moves|Dialogue 
 | Reference page | [Expectations.Arrangement.Node](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_expectations_1_1_arrangement_1_1_node.html) | 
 
 ## Types
-Currently, there is one type of atomic and six types of composites specified:
+Atomic expectations predict the realization of concrete dialogue moves by specific agents. In contrast, composites serve as containers for other expectations. We use the term _parent_ to refer to the composite itself and _children_ to refer to the collection of expectations it contains. Composites are used to indicate some temporal relationship among their children, and/or to impose logical constraint(s) upon them.  Currently, there is one type of atomic and six types of composites specified:
 
  - Atomics
      - [[Indefinite event]]
