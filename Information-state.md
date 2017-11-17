@@ -27,3 +27,5 @@ var state = new InformationState.Builder()
     // ...and so on for all desired components.
     .Build(); 
 ```
+### Access from within modules
+Modules have access to the information state and its components through their `State` property (inherited from the abstract [Module](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_agency_1_1_modules_1_1_module.html) class).
