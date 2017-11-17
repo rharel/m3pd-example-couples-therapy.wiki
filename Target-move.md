@@ -1,0 +1,1 @@
+The __target move__ is the [[dialogue move]] chosen by an [[agency system's|Agency model]] [[AS|Action selection]] module to be realized. [[AT|Action timing]] is responsible for indicating when it is an appropriate time to be realizing it, and [[AR|Action realization]] is in charge of the actual realization.
