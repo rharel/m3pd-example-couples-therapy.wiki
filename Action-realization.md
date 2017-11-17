@@ -18,7 +18,8 @@ sealed class MyAR: ARModule
 {
     public override RealizationStatus RealizeMove(DialogueMove move)
     {
-        // ...return RealizationStatus.Complete iff the realization of 'move' is complete, otherwise:
+        // ...return RealizationStatus.Complete iff the realization
+        // of 'move' is complete, otherwise:
         return RealizationStatus.InProgress;
     }
 }
