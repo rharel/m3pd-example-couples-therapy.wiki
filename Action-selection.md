@@ -1,4 +1,4 @@
-The __Action Selection module (AS)__ is responsible for selecting a target [[dialogue move]] for the [[system|Agency model]] to perform. It is invoked proceeding [[SU|State update]].
+The __Action Selection module (AS)__ is responsible for selecting a target [[dialogue move]] for the [[system|Agency model]] to perform (the [[target move]]). It is invoked proceeding [[SU|State update]].
 
 | __Vitals__     |                  |
 |:---------------|------------------|
