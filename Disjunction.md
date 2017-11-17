@@ -10,3 +10,4 @@ A __disjunction__ is a type of composite [[expectation]]. A disjunction `p` anti
 | Kind           | Composite        |
 | Perpetual      | No               |
 | Children       | `n >= 2`         | 
+| Has scope carrier | No            |  
