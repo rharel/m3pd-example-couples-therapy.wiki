@@ -1,4 +1,4 @@
-The __Recent Activity Perception module (RAP)__ is, together with [[CAP|Current activity perception]], one of the two perception modules. RAP is responsible for determining which [[dialogue events|Dialogue event]] have taken place, i.e. which dialogue moves have completed realization in the latest perception/action cycle and identifying the agents that produced them.
+The __Recent Activity Perception module (RAP)__ is, together with [[CAP|Current activity perception]], one of the two perception modules of an [[agency system|Agency model]]. RAP is responsible for determining which [[dialogue events|Dialogue event]] have taken place, i.e. which dialogue moves have completed realization in the latest perception/action cycle and identifying the agents that produced them.
 
 | __Vitals__     |                  |
 |:---------------|------------------|
