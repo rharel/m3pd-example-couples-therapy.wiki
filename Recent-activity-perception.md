@@ -8,7 +8,7 @@ The __Recent Activity Perception module (RAP)__ is, together with [[CAP|Current 
 | __Module specification__ |                           |
 |:-------------------------|---------------------------|
 | Input                    | _[Use-case dependent]_    |
-| Output                   | A set of dialogue events. |
+| Output                   | A set of [[dialogue events|Dialogue event]]. |
 | [[Invocation index\|Module invocation index]] | 0     |
 
 ## Implementation
