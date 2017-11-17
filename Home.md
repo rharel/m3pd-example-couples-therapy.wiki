@@ -24,9 +24,9 @@ The following lists related repositories:
 - [m3pd-common](https://github.com/rharel/m3pd-common): Common utilities shared across the entire project.
 
 ## Long-term goals
- - Integrate our [[expectation-based agency]] system with a goal-oriented engine for action selection. This, since currently [[expectations|Expectation node]] can only help us prune the search space but are unable to make a definitive final selection of an action to perform.
+ - Integrate our [[expectation-based agency]] system with a goal-oriented engine for action selection. This, since currently [[expectations|Expectation]] can only help us prune the search space but are unable to make a definitive final selection of an action to perform.
  - Invent new expectation types. In particular, ones dealing with failure of other expectations.
- - Improve the prototype application so that it is more realistic, and on the way discover which [[expectation arrangement]] designs and control flow mechanisms are required for modeling realistic, generic interactions in serious games.
+ - Improve the prototype application so that it is more realistic, and on the way discover which expectation arrangement designs and control flow mechanisms are required for modeling realistic, generic interactions in serious games.
 
 ## Further resources
  - [Class reference](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/annotated.html)
