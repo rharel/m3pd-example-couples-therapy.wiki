@@ -32,5 +32,8 @@ we view interaction as a sequence of events `I = (e1, e2, ...)` that take place 
 When a composite expectation has exactly one child currently active, this child is said to be its parent’s scope carrier. It is so termed because the resolution status of both child and parent is dependent on the same scope: the child’s. Among composites defined so far, the following posses scope-carrier children: [[sequences|Sequence]], [[repetitions|Repetition]], and possibly [[conditionals|Conditional]] (when their
 predicate applies). When a given expectation `x` has scope carrier `s(x)`, that child may also in turn have its own scope carrier `s(s(x))` and so on. We call the sequence `(x, s(x), s(s(x)), ...)` the _scope carrier chain_ of `x`. Scope carriers are relevant in the definition of a [[divergence]], and may also be incorporated in the definition of new expectation types invented in the future.
 
-## Inventing new expectation types
+## Usage
+Although each expectation may be instantiated directly, we recommend building expectation arrangements using the [[natural language interface]], especially if they are not being generated programmatically.
+
+### Inventing new expectation types
 To implement your own expectation type, simply derive from [Node](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_expectations_1_1_arrangement_1_1_node.html) and override the relevant abstract methods.
