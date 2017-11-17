@@ -11,6 +11,16 @@ The __Action Timing module (AT)__ is responsible for indicating whether now is a
 | Output                   | A Boolean value indicating either Stop or Go. |
 | [[Invocation index\|Module invocation index]] | 3     |
 
+## Output
+The module's output is a Boolean indicating either Stop or Go. What this implies for the system depends on its current activity status. The table below summarizes this. The term 'passive' refers to a system realizing the [[idle move|Dialogue-move#the-idle-move]], and 'active' to a system realizing anything but.
+
+| Status | Output | Implication |
+|:------:|:------:|:------------|
+| Passive | Stop | Remain idle. |
+| Passive | Go   | Begin realization of the target move. |
+| Active  | Stop | Cancel realization of move in progress (become passive). |
+| Active  | Go   | Resume/switch-to realization of the target move. |
+
 ## Implementation
 To implement AT, inherit from `ATModule` and override the `IsValidMoveNow` method:
 ```cs
