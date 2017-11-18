@@ -12,6 +12,11 @@ mind.
  - An __[[expectation-based agency]]__ system: It uses the concept of ‘expectations’ as a guide for both action selection and timing.
  - A prototype __[[case-study application|Couples therapy scenario]]__: Wherein all previously mentioned components function side by side and are used to simulate a minimal couples-therapy session scenario.
 
+## Long-term goals
+ - Integrate our [[expectation-based agency]] system with a goal-oriented engine for action selection. This, since currently [[expectations|Expectation]] can only help us prune the search space but are unable to make a definitive final selection of an action to perform.
+ - Invent new expectation types. In particular, ones dealing with failure of other expectations.
+ - Improve the prototype application so that it is more realistic, and on the way discover which expectation arrangement designs and control flow mechanisms are required for modeling realistic, generic interactions in serious games.
+
 ## Implementation
 
 The implementation of the above components is divided into several repositories. However, this repository ([m3pd-example-couples-therapy](https://github.com/rharel/m3pd-example-couples-therapy)) is the one dedicated for discussion and hosting extensive documentation of the entire project.
@@ -22,11 +27,6 @@ The following lists related repositories:
 - [m3pd-expectations](https://github.com/rharel/m3pd-expectations): Expectation-based action selection and timing.
 - [m3pd-example-couples-therapy](https://github.com/rharel/m3pd-example-couples-therapy): The prototype scenario application.
 - [m3pd-common](https://github.com/rharel/m3pd-common): Common utilities shared across the entire project.
-
-## Long-term goals
- - Integrate our [[expectation-based agency]] system with a goal-oriented engine for action selection. This, since currently [[expectations|Expectation]] can only help us prune the search space but are unable to make a definitive final selection of an action to perform.
- - Invent new expectation types. In particular, ones dealing with failure of other expectations.
- - Improve the prototype application so that it is more realistic, and on the way discover which expectation arrangement designs and control flow mechanisms are required for modeling realistic, generic interactions in serious games.
 
 ## Further resources
  - [Class reference](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/annotated.html)
