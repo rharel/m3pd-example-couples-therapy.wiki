@@ -1,4 +1,4 @@
-__Expectation-based agency__ is our proposed method for deriving action selection and timing from arrangements of [[expectations|Expectation]]. This is modeled on top of M<sup>3</sup>PD's [[agency model]], where we provide an mechanism for the implementation of both [[AS|Action selection]] and [[AT|Action timing]] modules.
+__Expectation-based agency__ is our proposed method for deriving action selection and timing from arrangements of [[expectations|Expectation]]. This is modeled on top of M<sup>3</sup>PD's [[agency model]], where we provide mechanisms for the implementation of both [[AS|Action selection]] and [[AT|Action timing]] modules.
 
 ## Action selection
 
