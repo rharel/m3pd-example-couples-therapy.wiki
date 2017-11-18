@@ -33,7 +33,7 @@ When a composite expectation has exactly one child currently active, this child 
 predicate applies). When a given expectation `x` has scope carrier `s(x)`, that child may also in turn have its own scope carrier `s(s(x))` and so on. We call the sequence `(x, s(x), s(s(x)), ...)` the _scope carrier chain_ of `x`. Scope carriers are relevant in the definition of a [[divergence]], and may also be incorporated in the definition of new expectation types invented in the future.
 
 ## Usage
-Although each expectation may be instantiated directly, we recommend building expectation arrangements using the [[natural language interface]], especially if they are not being generated programmatically.
+Although each expectation may be instantiated directly, we recommend building expectation arrangements using the [[natural language interface|Expectation natural language interface]], especially if they are not being generated programmatically.
 
 ### Inventing new expectation types
 To implement your own expectation type, simply derive from [Node](https://rharel.github.io/m3pd-example-couples-therapy/documentation/html/classrharel_1_1_m3_p_d_1_1_expectations_1_1_arrangement_1_1_node.html) and override the relevant abstract methods.
