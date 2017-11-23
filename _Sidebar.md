@@ -6,4 +6,4 @@ __Components__
  - [[Communication management system]]
  - [[Agency model]]
  - [[Expectation-based agency]]
- - [[Case-study application]]
+ - [[Couples therapy scenario]]

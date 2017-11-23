@@ -2,7 +2,7 @@
 Our ability to model, render, and animate realistic-looking virtual characters is improving rapidly. In contrast, progress in modes of interaction with these characters remains stagnant. Existing methods tend to suffer from three major drawbacks: they (1) support a limited number of communication modalities, (2) are heavily geared towards one-on-one, single-initiative type of interactions, and (3) are often built to serve in narrowly specialized scenarios. __The Multi-Modal Multi-Party Dialogue (M<sup>3</sup>PD) framework is an attempt to reach a practical, generic model for human-human conversation.__
 
 ## Research methodology
-Development of new conversation-modeling concepts and their implementation is motivated by a [[case-study application|Couples therapy scenario]] for a couples-therapy scenario. The goal is to continually explore, implement, and test new ideas to make the prototype more realistic without losing generality or compromising usability.
+Development of new conversation-modeling concepts and their implementation is motivated by a [[case study application|Couples therapy scenario]] for a couples-therapy scenario. The goal is to continually explore, implement, and test new ideas to make the prototype more realistic without losing generality or compromising usability.
 
 ## Project components
 So far the project consists of the following:
@@ -10,7 +10,7 @@ So far the project consists of the following:
  - A generic __[[agency model]]__: It decomposes an agent’s perception/action iteration into several modules, and is designed specifically with multi-party, interruption-enabled interaction in
 mind.
  - An __[[expectation-based agency]]__ system: It uses the concept of ‘expectations’ as a guide for both action selection and timing.
- - A prototype __[[case-study application|Couples therapy scenario]]__: Wherein all previously mentioned components function side by side and are used to simulate a minimal couples-therapy session scenario.
+ - A prototype __[[case study application|Couples therapy scenario]]__: Wherein all previously mentioned components function side by side and are used to simulate a minimal couples-therapy session scenario.
 
 ## Long-term goals
  - Integrate our [[expectation-based agency]] system with a goal-oriented engine for action selection. This, since currently [[expectations|Expectation]] can only help us prune the search space but are unable to make a definitive final selection of an action to perform.
